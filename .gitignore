@@ -1,0 +1,9 @@
+# Godot editor cache and imported assets
+.godot/
+
+# Exported builds
+/build/
+/dist/
+
+# macOS metadata
+.DS_Store
