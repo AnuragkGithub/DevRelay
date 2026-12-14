@@ -33,8 +33,8 @@ npm run preview
 
 ## Deploy to Vercel
 
-1. Push this project to a Git provider and import it in Vercel.
-2. Keep the project root set to this repository's root directory.
+1. Import the `DevRelay` repository in Vercel.
+2. Set **Root Directory** to `university-rag-document-assistant`.
 3. Vercel uses `npm install`, `npm run build`, and the `dist` output directory from `vercel.json`.
 4. Deploy. The public page is served by Vercel's static hosting; no Python or Streamlit server is required.
 
