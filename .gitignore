@@ -1,0 +1,17 @@
+# Godot editor cache and imported assets
+.godot/
+
+# Exported builds
+/build/
+/dist/
+
+# Local development environments and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vercel/
+
+# macOS metadata
+.DS_Store
